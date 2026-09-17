@@ -11,7 +11,7 @@ const courseLinks = [
 const offices = [
   {
     name: "Văn phòng Đơn Dương",
-    address: "42 đường 2/4, xã Đơn Dương, Lâm Đồng",
+    address: "60 đường 2 tháng 4, Thạnh Mỹ, Đơn Dương",
     phone: "0986.219.113",
   },
   {
