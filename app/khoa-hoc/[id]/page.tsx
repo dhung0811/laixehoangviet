@@ -140,7 +140,7 @@ export default async function CourseDetailPage({ params }: CoursePageProps) {
                   </svg>
                 </div>
                 <p className="text-gray-500 text-base mb-2">Khoá học này tư vấn trực tiếp theo nhu cầu</p>
-                <p className="text-gray-400 text-sm">Vui lòng liên hệ hotline <a href="tel:0986219113" className="text-primary font-semibold">0986.219.113</a> để được tư vấn lịch học phù hợp.</p>
+                <p className="text-gray-400 text-sm">Vui lòng liên hệ hotline <a href="tel:0399893290" className="text-primary font-semibold">0399.893.290</a> để được tư vấn lịch học phù hợp.</p>
               </div>
             )}
           </div>
@@ -189,13 +189,13 @@ export default async function CourseDetailPage({ params }: CoursePageProps) {
               <h3 className="text-white font-bold text-lg mb-1">Đăng ký tư vấn</h3>
               <p className="text-white/60 text-sm mb-5">Chúng tôi sẽ liên hệ trong 30 phút</p>
               <a
-                href="tel:0986219113"
+                href="tel:0399893290"
                 className="flex items-center justify-center gap-2 bg-gold text-primary font-bold text-sm w-full py-3 rounded-xl hover:bg-gold-light transition-colors mb-3"
               >
                 <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
                   <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z" />
                 </svg>
-                0986.219.113
+                0399.893.290
               </a>
               <Link
                 href="/"

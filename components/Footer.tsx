@@ -11,13 +11,13 @@ const courseLinks = [
 const offices = [
   {
     name: "Văn phòng Đơn Dương",
-    address: "60 đường 2 tháng 4, Thạnh Mỹ, Đơn Dương",
-    phone: "0986.219.113",
+    address: "50 đường 2 tháng 4, Thạnh Mỹ, Đơn Dương",
+    phone: "0399.893.290",
   },
   {
     name: "Văn phòng Đức Trọng",
     address: "47E Cù Chính Lan, xã Đức Trọng, Lâm Đồng",
-    phone: "0986.219.113",
+    phone: "0399.893.290",
   },
 ];
 
@@ -68,7 +68,7 @@ export default function Footer() {
                 </svg>
               </a>
               <a
-                href="tel:0986219113"
+                href="tel:0399893290"
                 className="w-10 h-10 rounded-lg bg-white/10 hover:bg-white/20 flex items-center justify-center transition-colors"
                 aria-label="Hotline"
               >
