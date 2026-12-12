@@ -2,8 +2,17 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Lịch thi sát hạch – Hoàng Việt",
-  description: "Lịch thi sát hạch lái xe sắp tới tại Lâm Đồng.",
+  title: "Lịch thi sát hạch",
+  description:
+    "Lịch thi sát hạch lái xe B, C1 sắp tới tại Lâm Đồng, Đơn Dương, Đức Trọng. Xem ngày thi và chuẩn bị hồ sơ cùng Trung tâm Hoàng Việt.",
+  keywords: "lịch thi sát hạch lái xe, sát hạch lái xe Lâm Đồng, sát hạch lái xe Đơn Dương",
+  alternates: { canonical: "/lich-thi-sat-hach" },
+  openGraph: {
+    title: "Lịch thi sát hạch – Hoàng Việt",
+    description: "Lịch thi sát hạch lái xe sắp tới tại Lâm Đồng.",
+    url: "/lich-thi-sat-hach",
+    type: "website",
+  },
 };
 
 const schedules = [

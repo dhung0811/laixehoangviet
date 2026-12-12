@@ -61,8 +61,16 @@ export async function generateMetadata({ params }: CoursePageProps): Promise<Met
   const course = courses[id];
   if (!course) return { title: "Không tìm thấy khoá học" };
   return {
-    title: `${course.title} – Hoàng Việt`,
-    description: course.description,
+    title: course.title,
+    description: `${course.description} Học phí ${course.price}.`,
+    keywords: `${course.title}, học lái xe Lâm Đồng, học phí ${course.title}, Hoàng Việt`,
+    alternates: { canonical: `/khoa-hoc/${id}` },
+    openGraph: {
+      title: `${course.title} – Hoàng Việt`,
+      description: course.description,
+      url: `/khoa-hoc/${id}`,
+      type: "website",
+    },
   };
 }
 

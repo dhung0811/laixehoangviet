@@ -18,7 +18,8 @@
       "Read(//mnt/d/abcxyz/**)",
       "PowerShell(Get-Command node, npm -ErrorAction SilentlyContinue)",
       "Bash(mkdir -p /mnt/d/abcxyz/laixehoangviet/scripts 2>/dev/null; echo \"ok\")",
-      "PowerShell(Copy-Item 'd:\\\\abcxyz\\\\laixehoangviet\\\\logo.jpg' 'd:\\\\abcxyz\\\\laixehoangviet\\\\app\\\\icon.jpg')"
+      "PowerShell(Copy-Item 'd:\\\\abcxyz\\\\laixehoangviet\\\\logo.jpg' 'd:\\\\abcxyz\\\\laixehoangviet\\\\app\\\\icon.jpg')",
+      "Bash(npm run *)"
     ],
     "additionalDirectories": [
       "\\mnt\\d\\abcxyz\\laixehoangviet"

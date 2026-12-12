@@ -2,8 +2,17 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Thông báo chiêu sinh – Hoàng Việt",
-  description: "Thông báo tuyển sinh các khoá học lái xe tại Trung tâm Hoàng Việt.",
+  title: "Thông báo chiêu sinh",
+  description:
+    "Thông báo tuyển sinh các khoá học bằng lái B tự động, B số sàn, C1 tại Trung tâm Đào tạo Lái xe Hoàng Việt, Lâm Đồng.",
+  keywords: "chiêu sinh lái xe, tuyển sinh học lái xe Lâm Đồng, khai giảng lớp lái xe",
+  alternates: { canonical: "/thong-bao-chieu-sinh" },
+  openGraph: {
+    title: "Thông báo chiêu sinh – Hoàng Việt",
+    description: "Thông báo tuyển sinh các khoá học lái xe tại Trung tâm Hoàng Việt.",
+    url: "/thong-bao-chieu-sinh",
+    type: "website",
+  },
 };
 
 const batches = [

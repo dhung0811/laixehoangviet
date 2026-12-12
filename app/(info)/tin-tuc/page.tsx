@@ -2,8 +2,17 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Tin tức – Hoàng Việt",
-  description: "Cập nhật tin tức mới nhất từ Trung tâm Đào tạo Lái xe Hoàng Việt.",
+  title: "Tin tức",
+  description:
+    "Cập nhật tin tức, thông tư và quy định mới nhất về đào tạo, sát hạch lái xe từ Trung tâm Đào tạo Lái xe Hoàng Việt tại Lâm Đồng.",
+  keywords: "tin tức lái xe, quy định sát hạch lái xe, thông tư đào tạo lái xe, Hoàng Việt Lâm Đồng",
+  alternates: { canonical: "/tin-tuc" },
+  openGraph: {
+    title: "Tin tức – Hoàng Việt",
+    description: "Cập nhật tin tức mới nhất từ Trung tâm Đào tạo Lái xe Hoàng Việt.",
+    url: "/tin-tuc",
+    type: "website",
+  },
 };
 
 const articles = [

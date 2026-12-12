@@ -2,8 +2,17 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Trả GPLX – Hoàng Việt",
-  description: "Hướng dẫn nhận Giấy phép lái xe sau khi đậu sát hạch tại Hoàng Việt.",
+  title: "Trả GPLX",
+  description:
+    "Hướng dẫn tra cứu và nhận Giấy phép lái xe sau khi đậu sát hạch tại Trung tâm Đào tạo Lái xe Hoàng Việt, Lâm Đồng.",
+  keywords: "tra GPLX, nhận giấy phép lái xe, trả bằng lái xe Lâm Đồng",
+  alternates: { canonical: "/tra-gplx" },
+  openGraph: {
+    title: "Trả GPLX – Hoàng Việt",
+    description: "Hướng dẫn nhận Giấy phép lái xe sau khi đậu sát hạch tại Hoàng Việt.",
+    url: "/tra-gplx",
+    type: "website",
+  },
 };
 
 const steps = [
